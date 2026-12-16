@@ -56,6 +56,7 @@ Pour importer les données dans MongoDB, exécuter :
 
 ```bash
 ./scripts/import_data.sh
+
 ```
 
 Le script réalise automatiquement les opérations suivantes :
@@ -106,7 +107,7 @@ VERIFICATION REUSSIE
 Ouvrir le shell MongoDB :
 
 ```bash
-docker exec -it queenbee-mongodb mongosh queenbee
+ docker exec -it queenbee-mongodb mongosh queenbee
 ```
 
 Quelques commandes utiles :
@@ -174,7 +175,7 @@ DEL formation
 Quitter Redis :
 
 ```redis
-EXIT
+EXITdocker
 ```
 
 **Accès Redis :**
