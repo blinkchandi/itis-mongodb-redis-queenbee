@@ -1,0 +1,628 @@
+[
+  {
+    "code": "SN-KOL-01",
+    "nom": "Rucher Savane Haute-Casamance (Kolda / Vélingara)",
+    "pays": "SN",
+    "pays_nom": "Sénégal",
+    "region": "Kolda",
+    "profil_climatique": "soudano_sahelien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.95,
+        12.88
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-SN-01",
+        "nom": "Coopérative Agroalimentaire de la Casamance (CAC/Miel - Antenne Kolda)",
+        "actif": true
+      },
+      {
+        "code": "COOP-SN-02",
+        "nom": "GIE Apicole de Vélingara",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 60,
+    "actif": true
+  },
+  {
+    "code": "SN-ZIG-01",
+    "nom": "Rucher Mangrove Kamobeul & Bignona",
+    "pays": "SN",
+    "pays_nom": "Sénégal",
+    "region": "Ziguinchor",
+    "profil_climatique": "soudano_guineen_cotier",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.43,
+        12.52
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-SN-03",
+        "nom": "Coopérative Agroalimentaire de la Casamance (CAC/Miel - Siège)",
+        "actif": true
+      },
+      {
+        "code": "COOP-SN-04",
+        "nom": "GIE Féminin Ahoumoula de Kamobeul",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 80,
+    "actif": true
+  },
+  {
+    "code": "SN-SED-01",
+    "nom": "Rucher Vergers Anacarde Sédhiou",
+    "pays": "SN",
+    "pays_nom": "Sénégal",
+    "region": "Sédhiou",
+    "profil_climatique": "soudano_guineen",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -15.55,
+        12.7
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-SN-05",
+        "nom": "Union des Producteurs Apicoles du Pakao",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 55,
+    "actif": true
+  },
+  {
+    "code": "SN-KED-01",
+    "nom": "Rucher Forêt & Savane Sinthiou Roudji",
+    "pays": "SN",
+    "pays_nom": "Sénégal",
+    "region": "Kédougou",
+    "profil_climatique": "soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -12.18,
+        12.56
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-SN-06",
+        "nom": "Union des Apiculteurs de Kédougou (UAK)",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 50,
+    "actif": true
+  },
+  {
+    "code": "SN-TAM-01",
+    "nom": "Rucher Sénégal Oriental Tambacounda",
+    "pays": "SN",
+    "pays_nom": "Sénégal",
+    "region": "Tambacounda",
+    "profil_climatique": "soudano_sahelien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -13.67,
+        13.77
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-SN-07",
+        "nom": "GIE Apicole du Boundou et Tambacounda",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 45,
+    "actif": true
+  },
+  {
+    "code": "SN-FAT-01",
+    "nom": "Rucher Mangrove Sine-Saloum & Joal-Fadiouth",
+    "pays": "SN",
+    "pays_nom": "Sénégal",
+    "region": "Fatick / Thiès",
+    "profil_climatique": "sahelien_cotier",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.58,
+        13.96
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-SN-08",
+        "nom": "Association Agir & Apiculteurs du Saloum",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 40,
+    "actif": true
+  },
+  {
+    "code": "CM-ADA-01",
+    "nom": "Rucher Plateau Ngaoundal & Tibati",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Adamaoua",
+    "profil_climatique": "tropical_soudano_guineen_altitude",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        13.27,
+        6.47
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-01",
+        "nom": "COOPCA-ANNOUR (Coopérative Apicole de l'Adamaoua)",
+        "actif": true
+      },
+      {
+        "code": "COOP-CM-02",
+        "nom": "GIC des Apiculteurs de Ngaoundal",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 120,
+    "actif": true
+  },
+  {
+    "code": "CM-ADA-02",
+    "nom": "Rucher Savane Meiganga & Banyo",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Adamaoua",
+    "profil_climatique": "tropical_soudano_guineen_altitude",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        14.29,
+        6.52
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-03",
+        "nom": "Union des GIC Apicoles du Mbéré",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 100,
+    "actif": true
+  },
+  {
+    "code": "CM-NW-01",
+    "nom": "Rucher Mont Oku & Forêt Kilum-Ijim (IGP Miel Blanc)",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Nord-Ouest",
+    "profil_climatique": "equatorial_altitude",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.52,
+        6.2
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-04",
+        "nom": "Oku Honey Cooperative (OHC)",
+        "actif": true
+      },
+      {
+        "code": "COOP-CM-05",
+        "nom": "Association des Producteurs de Miel Blanc d'Oku",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 90,
+    "actif": true
+  },
+  {
+    "code": "CM-NW-02",
+    "nom": "Rucher Hauts-Plateaux Kumbo & Bamenda",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Nord-Ouest",
+    "profil_climatique": "equatorial_altitude",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.67,
+        6.21
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-06",
+        "nom": "North West Beekeepers Association (NOWEBA)",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 85,
+    "actif": true
+  },
+  {
+    "code": "CM-OU-01",
+    "nom": "Rucher Agroforestier Dschang & Foumban",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Ouest",
+    "profil_climatique": "equatorial_altitude",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.05,
+        5.44
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-07",
+        "nom": "Plateforme Interprofessionnelle Apicole de l'Ouest",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 75,
+    "actif": true
+  },
+  {
+    "code": "CM-CE-01",
+    "nom": "Rucher Forêt-Savane Nkoteng & Bafia",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Centre",
+    "profil_climatique": "equatorial_transition",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        12.03,
+        4.51
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-08",
+        "nom": "Coopérative Apicole de la Haute-Sanaga",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 45,
+    "actif": true
+  },
+  {
+    "code": "CM-ES-01",
+    "nom": "Rucher Forestier Bertoua & Befalone",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Est",
+    "profil_climatique": "equatorial_guineen",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        13.68,
+        4.58
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-09",
+        "nom": "GIC des Apiculteurs du Lom-et-Djérem",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 40,
+    "actif": true
+  },
+  {
+    "code": "CM-EN-01",
+    "nom": "Rucher Savane Sèche Maroua & Mokolo",
+    "pays": "CM",
+    "pays_nom": "Cameroun",
+    "region": "Extrême-Nord",
+    "profil_climatique": "sahelo_soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        14.32,
+        10.59
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CM-10",
+        "nom": "Union des Apiculteurs des Monts Mandara",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 35,
+    "actif": true
+  },
+  {
+    "code": "CI-HAM-01",
+    "nom": "Rucher Centre National Katiola",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Hambol",
+    "profil_climatique": "tropical_sub_soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.1,
+        8.14
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-01",
+        "nom": "UNASCACI (Union Nationale des Sociétés Coopératives d'Apiculteurs de CI)",
+        "actif": true
+      },
+      {
+        "code": "COOP-CI-02",
+        "nom": "Coopérative Apicole du Hambol",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 50,
+    "actif": true
+  },
+  {
+    "code": "CI-POR-01",
+    "nom": "Rucher Vergers Anacarde Korhogo",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Poro",
+    "profil_climatique": "tropical_soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.63,
+        9.45
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-03",
+        "nom": "UCONAKO (Section Apiculture et Anacarde)",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 45,
+    "actif": true
+  },
+  {
+    "code": "CI-GBE-01",
+    "nom": "Rucher Savane Préforestière Bouaké",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Gbêkê",
+    "profil_climatique": "equatorial_transition",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03,
+        7.69
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-04",
+        "nom": "Coopérative Le Cercle de Colonie (Bouaké)",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 40,
+    "actif": true
+  },
+  {
+    "code": "CI-TCH-01",
+    "nom": "Rucher Savane Nord Ferkessédougou",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Tchologo",
+    "profil_climatique": "tropical_soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.19,
+        9.59
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-05",
+        "nom": "Coopérative Apicole du Tchologo",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 35,
+    "actif": true
+  },
+  {
+    "code": "CI-BAG-01",
+    "nom": "Rucher Vergers & Karité Boundiali",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Bagoué",
+    "profil_climatique": "tropical_soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -6.48,
+        9.52
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-06",
+        "nom": "Coopérative des Apiculteurs de la Bagoué",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 35,
+    "actif": true
+  },
+  {
+    "code": "CI-BEL-01",
+    "nom": "Rucher Centre Yamoussoukro & Toumodi",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Bélier",
+    "profil_climatique": "equatorial_transition",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.27,
+        6.82
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-07",
+        "nom": "Société Coopérative Apicole du Bélier",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 30,
+    "actif": true
+  },
+  {
+    "code": "CI-IFF-01",
+    "nom": "Rucher Centre-Est Daoukro",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Iffou",
+    "profil_climatique": "equatorial_transition",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.96,
+        7.05
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-08",
+        "nom": "Coopérative Apicole de l'Iffou",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 30,
+    "actif": true
+  },
+  {
+    "code": "CI-WOR-01",
+    "nom": "Rucher Nord-Ouest Séguéla",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Worodougou",
+    "profil_climatique": "tropical_sub_soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -6.67,
+        7.96
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-09",
+        "nom": "Coopérative des Apiculteurs du Worodougou",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 30,
+    "actif": true
+  },
+  {
+    "code": "CI-TON-01",
+    "nom": "Rucher Montagneux Man",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Tonkpi",
+    "profil_climatique": "equatorial_montagne",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -7.55,
+        7.41
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-10",
+        "nom": "Coopérative Apicole des Montagnes (Tonkpi)",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 25,
+    "actif": true
+  },
+  {
+    "code": "CI-IND-01",
+    "nom": "Rucher Agroforestier Abengourou",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Indénié-Djuablin",
+    "profil_climatique": "equatorial_guineen",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.49,
+        6.72
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-11",
+        "nom": "Coopérative Apicole de l'Indénié",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 25,
+    "actif": true
+  },
+  {
+    "code": "CI-BAF-01",
+    "nom": "Rucher Savane Touba",
+    "pays": "CI",
+    "pays_nom": "Côte d'Ivoire",
+    "region": "Bafing",
+    "profil_climatique": "tropical_sub_soudanien",
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -7.68,
+        8.28
+      ]
+    },
+    "cooperatives": [
+      {
+        "code": "COOP-CI-12",
+        "nom": "Groupement Apicole du Bafing",
+        "actif": true
+      }
+    ],
+    "nb_ruches_cible": 25,
+    "actif": true
+  }
+]
+
